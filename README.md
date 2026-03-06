@@ -18,6 +18,7 @@ A local server like xampp or mamp is needed in order to run this app locally. It
 
 
 ## Contributing
+Aliyu Adamu Kasallah: added cbt2.sql file, and also make little adjustment to the program.
 
 
 ## Authors

@@ -62,6 +62,7 @@ jQuery(".login").submit(function(e){
 			 }, error: function(jqXHR, textStatus, errorThrown){
 					alert('error');
 			 } **/       
+        alert("Server response: [" + response + "]");
 				if(response == "True")
 				{
 					//alert('Yes');
@@ -73,7 +74,7 @@ jQuery(".login").submit(function(e){
 				}else{
 					//alert('No');
 					$.jGrowl("Invalid Login Details", { header: 'Access Denied' });
-                }
+        }
 			}
 		});
 		return false;

@@ -12,6 +12,20 @@ if (isset($_POST['submit'])){
   $confirmPass = $_POST['confirmPass'];
   $department = $_POST['department'];
 
+  // Create table if it does not exist
+$createTable = "CREATE TABLE IF NOT EXISTS student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    fullname VARCHAR(100) NOT NULL,
+    username VARCHAR(50) NOT NULL,
+    emailAddress VARCHAR(100) NOT NULL,
+    matricNo VARCHAR(50) NOT NULL,
+    dept VARCHAR(100) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    confirmPassword VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+)";
+
+$conn->query($createTable);
 
   // check if all field is not empty
   if (empty($surName && $firstName && $username && $email && $matricNo && $password && $confirmPass && $department) == false)
